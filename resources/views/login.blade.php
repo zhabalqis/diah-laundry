@@ -77,7 +77,7 @@ label{display:block;font-weight:700;font-size:.86rem;margin-bottom:6px}
 
     @if($errors->any())<div class="err" role="alert"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg><span>{{ $errors->first() }}</span></div>@endif
 
-    <form method="post" action="{{ url('/login') }}">@csrf
+    <form method="post" action="/login">@csrf
       <label for="u">Username</label>
       <div class="f">
         <span class="ik"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
