@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" width="440" height="300">
+<rect width="440" height="300" fill="#E0F7FA"/><g transform="translate(20 0)">
+<circle cx="60" cy="60" r="38" fill="#fff" opacity=".35"/><circle cx="350" cy="250" r="50" fill="#fff" opacity=".3"/>
+<path d="M200 52 q0-22 20-20 q18 2 14 20 q-3 12 -34 22" fill="none" stroke="#00838F" stroke-width="6" stroke-linecap="round"/>
+<path d="M130 112 L200 76 L270 112" fill="none" stroke="#00838F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M165 100 L200 92 L235 100 L285 125 L265 160 L245 150 L245 240 L155 240 L155 150 L135 160 L115 125Z" fill="#fff" stroke="#00838F" stroke-width="6" stroke-linejoin="round"/>
+<path d="M175 96 L200 126 L225 96" fill="#B2EBF2" stroke="#00838F" stroke-width="5" stroke-linejoin="round"/>
+<g fill="#00ACC1"><circle cx="200" cy="150" r="4"/><circle cx="200" cy="175" r="4"/></g><polygon transform="translate(290 60) scale(1.3)" points="14,0 0,28 12,28 8,50 30,20 17,20 24,0" fill="#FFC107" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M70 95 l5 11 11 5-11 5-5 11-5-11-11-5 11-5z" fill="#4DD0E1"/>
+<rect x="24" y="238" width="104" height="38" rx="19" fill="#00ACC1"/>
+<text x="76" y="263" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">1 HARI</text>
+</g></svg>

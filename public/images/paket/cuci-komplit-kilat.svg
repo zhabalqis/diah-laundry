@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" width="440" height="300">
+<rect width="440" height="300" fill="#FFF3E0"/><g transform="translate(20 0)">
+<circle cx="60" cy="60" r="38" fill="#fff" opacity=".35"/><circle cx="350" cy="250" r="50" fill="#fff" opacity=".3"/>
+<rect x="130" y="40" width="150" height="196" rx="18" fill="#fff" stroke="#FB8C00" stroke-width="5"/>
+<rect x="130" y="40" width="150" height="40" rx="18" fill="#FB8C00"/><rect x="130" y="62" width="150" height="18" fill="#FB8C00"/>
+<circle cx="155" cy="60" r="8" fill="#fff"/><circle cx="180" cy="60" r="8" fill="#fff" opacity=".7"/><rect x="215" y="53" width="48" height="14" rx="7" fill="#fff" opacity=".85"/>
+<circle cx="205" cy="158" r="56" fill="#E3F2FD" stroke="#FB8C00" stroke-width="8"/>
+<circle cx="205" cy="158" r="42" fill="#FFB74D"/>
+<path d="M165 160 q10 -12 20 0 t20 0 t20 0 t20 0 v30 h-80z" fill="#fff" opacity=".55"/>
+<circle cx="190" cy="140" r="6" fill="#fff" opacity=".8"/><circle cx="220" cy="148" r="4" fill="#fff" opacity=".8"/><polygon transform="translate(255 170) scale(1.2)" points="14,0 0,28 12,28 8,50 30,20 17,20 24,0" fill="#FFD600" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M300 90 h45 M310 112 h60 M300 134 h40" stroke="#FB8C00" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+<rect x="24" y="238" width="104" height="38" rx="19" fill="#FB8C00"/>
+<text x="76" y="263" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">1 HARI</text>
+</g></svg>

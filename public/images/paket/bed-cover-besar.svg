@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" width="440" height="300">
+<rect width="440" height="300" fill="#FCE4EC"/><g transform="translate(20 0)">
+<circle cx="60" cy="60" r="38" fill="#fff" opacity=".35"/><circle cx="350" cy="250" r="50" fill="#fff" opacity=".3"/>
+<rect x="85" y="80" width="230" height="26" rx="10" fill="#8D6E63"/>
+<rect x="85" y="80" width="20" height="160" rx="8" fill="#8D6E63"/><rect x="295" y="80" width="20" height="160" rx="8" fill="#8D6E63"/>
+<rect x="115" y="106" width="170" height="36" rx="16" fill="#fff" stroke="#F48FB1" stroke-width="4"/>
+<rect x="100" y="132" width="200" height="96" rx="18" fill="#D81B60"/>
+<path d="M100 150 h200" stroke="#F06292" stroke-width="22" stroke-linecap="round" opacity=".7"/>
+<g fill="#F8BBD0"><circle cx="135" cy="190" r="7"/><circle cx="175" cy="205" r="7"/><circle cx="215" cy="190" r="7"/><circle cx="255" cy="205" r="7"/></g>
+<path d="M330 70 l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#F48FB1"/>
+<rect x="24" y="238" width="104" height="38" rx="19" fill="#D81B60"/>
+<text x="76" y="263" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">BESAR</text>
+</g></svg>

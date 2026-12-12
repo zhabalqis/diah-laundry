@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" width="440" height="300">
+<rect width="440" height="300" fill="#FFEBEE"/><g transform="translate(20 0)">
+<circle cx="60" cy="60" r="38" fill="#fff" opacity=".35"/><circle cx="350" cy="250" r="50" fill="#fff" opacity=".3"/>
+<rect x="188" y="30" width="30" height="16" rx="4" fill="#C62828"/><rect x="176" y="22" width="54" height="12" rx="6" fill="#E53935"/>
+<circle cx="203" cy="148" r="88" fill="#fff" stroke="#E53935" stroke-width="10"/>
+<circle cx="203" cy="148" r="70" fill="#FFCDD2" opacity=".5"/>
+<g stroke="#C62828" stroke-width="4" stroke-linecap="round"><path d="M203 86v12M203 198v12M141 148h12M253 148h12M159 104l8 8M247 192l-8-8M247 104l-8 8M159 192l8-8"/></g>
+<path d="M203 148 L203 108" stroke="#C62828" stroke-width="6" stroke-linecap="round"/><path d="M203 148 L232 164" stroke="#E53935" stroke-width="5" stroke-linecap="round"/><circle cx="203" cy="148" r="8" fill="#C62828"/>
+<path d="M300 100 h60 M310 125 h70 M300 150 h50" stroke="#E53935" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+<path d="M300 200 l20-14 14 8 14-8 20 14-12 14-10-6v38h-26v-38l-10 6z" fill="#fff" stroke="#E53935" stroke-width="4" stroke-linejoin="round"/>
+<rect x="24" y="238" width="104" height="38" rx="19" fill="#E53935"/>
+<text x="76" y="263" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">6 JAM</text>
+</g></svg>

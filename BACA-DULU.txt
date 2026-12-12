@@ -1,0 +1,19 @@
+DIAH LAUNDRY VERSI LARAVEL - CARA PASANG
+
+1. Buka Laragon, klik Menu > Quick app > Laravel, beri nama: diah-laundry
+   (atau di terminal: composer create-project laravel/laravel diah-laundry)
+2. Ekstrak zip ini. Salin semua folder di dalamnya (app, database, public,
+   resources, routes) ke folder project Laravel tadi, pilih Replace/timpa.
+3. Buka file .env di project, pastikan:
+     DB_CONNECTION=mysql
+     DB_HOST=127.0.0.1
+     DB_DATABASE=db_laundry
+     DB_USERNAME=root
+     DB_PASSWORD=
+   Lalu buat database kosong bernama db_laundry (Laragon > Database).
+4. Buka terminal Laragon di folder project, lalu ketik:
+     php artisan migrate --seed
+     php artisan serve
+5. Buka http://127.0.0.1:8000  (login: admin / admin)
+
+Ulang dari awal (hapus data): php artisan migrate:fresh --seed

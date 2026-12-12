@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" width="440" height="300">
+<rect width="440" height="300" fill="#FBE9E7"/><g transform="translate(20 0)">
+<circle cx="60" cy="60" r="38" fill="#fff" opacity=".35"/><circle cx="350" cy="250" r="50" fill="#fff" opacity=".3"/>
+<g transform="translate(215 108) rotate(-8) scale(.8) translate(-200 -170)"><path d="M95 120 q105 -34 210 0 q14 50 0 100 q-105 34 -210 0 q-14 -50 0 -100z" fill="#FFCCBC" stroke="#E64A19" stroke-width="7" stroke-linejoin="round"/></g>
+<g transform="translate(200 160) rotate(5) scale(.85) translate(-200 -170)"><path d="M95 120 q105 -34 210 0 q14 50 0 100 q-105 34 -210 0 q-14 -50 0 -100z" fill="#fff" stroke="#E64A19" stroke-width="7" stroke-linejoin="round"/>
+<path d="M95 120 q105 -34 210 0 q14 50 0 100 q-105 34 -210 0 q-14 -50 0 -100z" fill="none" stroke="#FFAB91" stroke-width="4" stroke-dasharray="9 8" transform="translate(200 170) scale(.86) translate(-200 -170)"/>
+<path d="M170 170 q30 -22 60 0 q-30 22 -60 0z" fill="#FFAB91"/></g><path d="M330 50 l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#FF8A65"/><path d="M60 150 l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#FFAB91"/>
+<rect x="24" y="238" width="104" height="38" rx="19" fill="#E64A19"/>
+<text x="76" y="263" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">SET</text>
+</g></svg>
